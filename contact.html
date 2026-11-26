@@ -13,6 +13,12 @@
     <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/x-icon" href=""/>
   <title>Dean Kaski portfolio website</title>
+  <style>
+    .main-title {
+      display: flex;
+      
+    }
+  </style>
 </head>
 <body>
   <section>
@@ -36,49 +42,74 @@
     </header>
   </section>
   <main>
-    <header>
+    <header class="main-title">
       <h1>Contact page</h1>
     </header>
     <form action="" method="post">
-      <div>
-        <label for="fname">First name:</label>
-        <input type="text" id="fname" name="fname" placeholder="Enter first name here" required>
-      </div>
-
-      <br>
-
-      <div>
-        <label for="lname">Last name:</label>
-        <input type="text" id="lname" name="lname" placeholder="Enter last name here" required>
-      </div>
-
-      <br>
-
-      <div>
-        <label for="sender">Are you a</label>
-        <label for="company">Company</label>
-        <input type="radio" id="company" name="sender">
-
-        <label for="private">Private</label>
-        <input type="radio" id="private" name="sender">
-      </div>
-
-      <br>
+      <p>Send me a message and I'll get back to you.</p>
+      <fieldset>
+        <legend>What is your full name?</legend>
+        <div>
+          <label for="fname">First name:</label>
+          <input type="text" id="fname" name="fname" placeholder="Enter first name here" required>
+        </div>
+  
+        <div>
+          <label for="lname">Last name:</label>
+          <input type="text" id="lname" name="lname" placeholder="Enter last name here" required>
+        </div>
+      </fieldset>
 
       <div>
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" placeholder="Example@email.com" required>
       </div>
 
-      <br>
-
+      <div>
+        <label for="subject">Subject:</label>
+        <select name="topic" id="subject" required>
+          <option value="" selected disabled>Choose a topic</option>
+          <option value="support">Support</option>
+          <option value="feedback">Feedback</option>
+          <option value="freelance">Freelance Work</option>
+          <option value="proposition">Job Proposition</option>
+        </select>
+      </div>
+      
       <div>
         <label for="message">Message:</label>
-        <textarea name="sender-text" id="message" placeholder="Write Here"></textarea>
+        <textarea name="sender-text" id="message" placeholder="Write Here" required minlength="15" maxlength="200"></textarea>
       </div>
+
+      <fieldset>
+        <legend>Are you a..?</legend>
+
+        <label for="company">Company</label>
+        <input type="radio" id="company" name="sender_type" value="company">
+
+        <label for="private">Private</label>
+        <input type="radio" id="private" name="sender_type" value="private">
+      </fieldset>
+
+      <fieldset>
+        <legend>How did you hear of me?</legend>
+
+        <label for="search">Search</label>
+        <input type="radio" id="search" name="referral_source" value="search">
+
+        <label for="friend">Friend</label>
+        <input type="radio" id="friend" name="referral_source" value="friend">
+
+        <label for="social-media">Social media</label>
+        <input type="radio" id="social-media" name="referral_source" value="social-media">
+      </fieldset>
+
+      <label for="updates">Send me updates</label>
+      <input type="checkbox" id="updates" name="updates" value="yes">
+      
       <div>
-        <input type="reset">
-        <input type="submit">
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
       </div>
     </form>
   </main>
