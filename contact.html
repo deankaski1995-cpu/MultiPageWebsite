@@ -14,9 +14,84 @@
   <link rel="icon" type="image/x-icon" href=""/>
   <title>Dean Kaski portfolio website</title>
   <style>
+    body {
+      width: min(100% - 2rem, 50rem);
+      margin-inline: auto;
+    }
+
     .main-title {
+      text-align: center;
+      padding-bottom: 0;
+    }
+
+    fieldset {
+      border: 0;
+      margin: 0;
+      padding: 0;
+    }
+
+    form {
+      text-align: left;
+      padding-inline: clamp(1rem, 4vw, 3rem);
       display: flex;
-      
+      flex-direction: column;
+      gap: clamp(1rem, 3vh, 3rem);
+      margin-bottom:clamp(4rem, 7vh, 8rem);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: minmax(8rem, 10rem) minmax(0, 1fr);
+      align-items: center;
+      gap: 1rem;
+    }
+
+    form p {
+      margin-top: clamp(2rem, 6vh, 6rem);
+      margin-bottom: clamp(1rem, 3vh, 3rem);
+    }
+
+    form legend {
+      padding: 0;
+      padding-bottom: clamp(0.5rem, 1.5vh, 1.5rem);
+    }
+
+    form .name-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .radio-options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .choice {
+      display: inline-flex;
+      align-items:flex-start;
+      gap: 0.5rem;
+    }
+
+    .updates-row {
+      margin-block: 0.5rem;
+    }
+
+    form input,
+    form select,
+    form textarea{
+      border: 1px solid;
+      border-radius: 0.5rem;
+    }
+
+    footer {
+      text-align: left;
+      padding-inline: clamp(1rem, 4vw, 3rem);
+      border-top: 1.5px solid gray ;
+    }
+
+    footer p {
+      margin-block: clamp(1rem, 2vh, 3rem);
     }
   </style>
 </head>
@@ -47,65 +122,80 @@
     </header>
     <form action="" method="post">
       <p>Send me a message and I'll get back to you.</p>
-      <fieldset>
+      <fieldset class="name-fields">
         <legend>What is your full name?</legend>
-        <div>
+        <div class="form-row">
           <label for="fname">First name:</label>
           <input type="text" id="fname" name="fname" placeholder="Enter first name here" required>
         </div>
   
-        <div>
+        <div class="form-row">
           <label for="lname">Last name:</label>
           <input type="text" id="lname" name="lname" placeholder="Enter last name here" required>
         </div>
       </fieldset>
 
-      <div>
+      <div class="form-row">
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" placeholder="Example@email.com" required>
       </div>
 
-      <div>
+      <div class="form-row">
         <label for="subject">Subject:</label>
         <select name="topic" id="subject" required>
           <option value="" selected disabled>Choose a topic</option>
           <option value="support">Support</option>
           <option value="feedback">Feedback</option>
           <option value="freelance">Freelance Work</option>
-          <option value="proposition">Job Proposition</option>
+          <option value="propostion">Job Propostion</option>
+          <option value="other">Others</option>
         </select>
       </div>
       
-      <div>
+      <div class="form-row">
         <label for="message">Message:</label>
         <textarea name="sender-text" id="message" placeholder="Write Here" required minlength="15" maxlength="200"></textarea>
       </div>
 
-      <fieldset>
+      <fieldset class="radio-options">
         <legend>Are you a..?</legend>
 
-        <label for="company">Company</label>
-        <input type="radio" id="company" name="sender_type" value="company">
+        <label for="company" class="choice">
+          <input type="radio" id="company" name="sender_type" value="company" class="choice">
+          Company
+        </label>
 
-        <label for="private">Private</label>
-        <input type="radio" id="private" name="sender_type" value="private">
+        <label for="private" class="choice">
+          <input type="radio" id="private" name="sender_type" value="private">
+          Private
+        </label>
       </fieldset>
 
-      <fieldset>
+      <fieldset class="radio-options">
         <legend>How did you hear of me?</legend>
 
-        <label for="search">Search</label>
-        <input type="radio" id="search" name="referral_source" value="search">
+        <label for="search" class="choice">
+          <input type="radio" id="search" name="referral_source" value="search">
+          Search
+        </label>
 
-        <label for="friend">Friend</label>
-        <input type="radio" id="friend" name="referral_source" value="friend">
+        <label for="friend" class="choice">
+          <input type="radio" id="friend" name="referral_source" value="friend">
+          Friend
+        </label>
 
-        <label for="social-media">Social media</label>
-        <input type="radio" id="social-media" name="referral_source" value="social-media">
+        <label for="social-media" class="choice">
+          <input type="radio" id="social-media" name="referral_source" value="social-media">
+          Social media
+        </label>
       </fieldset>
 
-      <label for="updates">Send me updates</label>
-      <input type="checkbox" id="updates" name="updates" value="yes">
+      <div class="updates-row">
+        <label for="updates" class="choice">
+          <input type="checkbox" id="updates" name="updates" value="yes">
+          Send me updates
+        </label>
+      </div>
       
       <div>
         <button type="reset">Reset</button>
@@ -114,7 +204,7 @@
     </form>
   </main>
   <footer>
-    <p>all rights reserved 2026</p>
+    <p>&copy; All rights reserved 2026</p>
   </footer>
 </body>
 </html>
