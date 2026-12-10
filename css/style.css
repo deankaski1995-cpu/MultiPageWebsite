@@ -10,6 +10,7 @@ html {
 
 body {
   font-size: 1.6rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -71,6 +72,13 @@ ul {
 .titles h1,
 .titles p {
   margin: 0;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
 }
 
 header {
