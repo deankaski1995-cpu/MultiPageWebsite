@@ -5,12 +5,12 @@
 }
 
 main > div > article:nth-of-type(odd) {
-  background-color: lightgray;
+  background-color: var(--bg-page);
 }
 
 article {
   padding-bottom: clamp(4rem, 2vh, 6rem);
-  border-bottom: 1px solid black;
+  border-bottom: 1px solid var(--brd-prime);
 }
 
 article > * {
@@ -33,7 +33,7 @@ article ul {
 
 article a {
   cursor: default;
-  color: blue;
+  color: var(--btn-link);
 }
 
 article a span {

@@ -5,12 +5,12 @@
 }
 
 main > div > article:nth-of-type(odd) {
-  background-color: lightgray;
+  background-color: var(--bg-subtle);
 }
 
 article {
   padding-bottom: clamp(3rem, 1.5vh, 5rem);
-  border-bottom: 1px solid black;
+  border-bottom: 1px solid var(--brd-prime);
 }
 
 article > * {

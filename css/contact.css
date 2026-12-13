@@ -64,7 +64,7 @@ form .name-fields {
 form input,
 form select,
 form textarea{
-  border: 1px solid;
+  border: 1px solid var(--brd-prime);
   border-radius: 0.5rem;
 }
 
@@ -75,7 +75,7 @@ form label[for="message"]{
 footer {
   text-align: left;
   padding-inline: clamp(1rem, 4vw, 3rem);
-  border-top: 1.5px solid gray ;
+  border-top: 1.5px solid var(--brd-subtle) ;
 }
 
 footer p {
