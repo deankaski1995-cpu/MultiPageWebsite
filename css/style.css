@@ -14,6 +14,8 @@
   --wrd-prime: black;
   --wrd-subtle: gray;
   --btn-link: blue;
+  --up-toggle-btn: white;
+  --dwn-toggle-btn: lightgray;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -67,6 +69,31 @@ nav {
   justify-content: space-between;
   width: min(100% - 2rem, 70rem);
   margin-inline: auto;
+}
+
+.btn-dark {
+  border: none;
+  width: clamp(5.5rem, 8.2vw, 7.8rem);
+  height: clamp(2.2rem, 10vh, 2.5rem);
+  position: relative;
+  display: block;
+  background-color: var(--bg-subtle);
+  border-radius: 20rem;
+  box-shadow: inset 0rem 0.5rem 1.5rem rgba(0, 0, 0, 0.4), inset 0rem -0.5rem 1.5rem rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.btn-dark::after {
+  content: "";
+  width: clamp(1.762rem, 8vh, 2rem);
+  height: clamp(1.762rem, 8vh, 2rem);
+  position: absolute;
+  top: 51%;
+  transform: translateY(-50%);
+  left: 0.4rem;
+  background: linear-gradient(180deg, var(--up-toggle-btn), var(--dwn-toggle-btn));
+  border-radius: 18rem;
+  box-shadow: 0rem 0.5rem 1rem rgba(0, 0, 0, 0.2);
 }
 
 nav ul {
