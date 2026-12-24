@@ -11,7 +11,7 @@ aside {
 }
 
 aside li + li {
-  border-top: 1px solid black;
+  border-top: 1px solid var(--brd-prime);
 }
 
 aside li a {
@@ -34,22 +34,22 @@ aside li a {
 }
 
 .home-container > .main-content-container {
-  border-left: 1px solid black;
+  border-left: 1px solid var(--brd-prime);
 }
 
 
 .main-content-container > section + section {
-  border-left: 1px solid black;
+  border-left: 1px solid var(--brd-prime);
   padding-bottom: clamp(3rem, 5vh, 6rem);
   padding-inline: clamp(2rem, 5vw, 4rem);
 }
 
 .main-content-container span {
-  color: blue;
+  color: var(--btn-link);
 }
 
 .experience-container-one {
-  border-bottom: 1px solid black;
+  border-bottom: 1px solid var(--brd-prime);
   padding-bottom: clamp(3rem, 5vh, 6rem);
   padding-inline: clamp(2rem, 5vw, 4rem);
 }
@@ -67,7 +67,7 @@ aside li a {
 footer {
   display: flex;
   flex-direction: column;
-  border-top: 0.1rem solid black;
+  border-top: 0.1rem solid var(--brd-prime);
   padding-inline: clamp(1rem, 5vw, 4rem);
 }
 
@@ -80,13 +80,13 @@ footer {
   display: flex;
   flex-direction: column;
   flex: 1;
-  border: 1px solid black;
+  border: 1px solid var(--brd-prime);
   border-radius: 3rem;
   padding: clamp(0.5rem, 4%, 2rem);
 }
 
 .reviews-container section ul {
-  color: gray;
+  color: var(--brd-subtle);
   margin-top: auto;
 }
 footer > section + section {
@@ -108,11 +108,11 @@ footer > section + section {
 
   aside ul {
     margin: 0;
-    border-top: 1px solid black;
+    border-top: 1px solid var(--brd-prime);
   }
 
   aside li {
-    background-color: lightgray;
+    background-color: var(--bg-subtle);
   }
 
   .home-container > .main-content-container {
@@ -122,7 +122,7 @@ footer > section + section {
   .main-content-container {
     flex-direction: column;
     text-align: left;
-    border-top: 1px solid black;
+    border-top: 1px solid var(--brd-prime);
   }
 
   .main-content-container .work-experience-container{
@@ -131,7 +131,7 @@ footer > section + section {
   
   .experience-container-one,
   .experience-container-two {
-    background-color: lightgray;
+    background-color: var(--bg-subtle);
   }
 
   .experience-container-one h2,
@@ -146,17 +146,17 @@ footer > section + section {
   }
 
   .experience-title-container {
-    background-color: white;
+    background-color: var(--bg-page);
     margin-inline: calc(-1 * clamp(2rem, 5vw, 4rem));
     padding: clamp(1rem, 2vh, 3rem);
     text-align: center;
     font-size: 1.2rem;
     margin-block: 0;
-    border-bottom: 0.1rem solid black;
+    border-bottom: 0.1rem solid var(--brd-prime);
   }
 
   .main-content-container > section + section {
-    border-top: 1px solid black;
+    border-top: 1px solid var(--brd-prime);
     border-left: none;
   }
 
