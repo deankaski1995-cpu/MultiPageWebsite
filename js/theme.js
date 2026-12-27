@@ -1,4 +1,4 @@
-const savedTheme = localStorage.getItem("theme")
+const savedTheme = localStorage.getItem("theme");
 
 if (savedTheme  === "dark" || savedTheme === "light"){
   document.documentElement.dataset.theme = savedTheme;
@@ -14,5 +14,5 @@ themeToggle.addEventListener("click", () => {
   
   document.documentElement.dataset.theme = nextTheme;
   document.documentElement.classList.add("theme-ready");
-  localStorage.setItem("theme", nextTheme)
+  localStorage.setItem("theme", nextTheme);
 })
